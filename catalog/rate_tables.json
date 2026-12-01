@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "note": "All amounts in paisa, all rates in basis points (12.37% = 1237). Figures are estimates from general knowledge; confirm with the Department of National Savings, a bank and the NBR before each release.",
-  "update_url": "https://raw.githubusercontent.com/abdullah-al-faahim/finutopia-releases/main/catalog",
+  "update_url": "https://raw.githubusercontent.com/abdullah-al-faahim/taka-releases/main/catalog",
   "schemes": {
     "family": {
       "tenure_months": 60,
@@ -343,5 +343,13 @@
       "rate_bp": 900,
       "source_url": "https://www.bkash.com/en/products-services/savings/fdr"
     }
+  },
+  "treasury": {
+    "note": "Bangladesh Government Treasury Bills and Bonds, bought through a bank or primary dealer with a BP ID: Tk 1 lakh face value and multiples. Bills are sold at a discount and repaid at face value; bonds pay a coupon every 6 months. Yields are Bangladesh Bank's latest auction cut-offs (bills, 23 Nov 2026) and market yields by tenor (bonds, 12 Nov 2026), only starting values. Tax is 10% deducted at source on the discount or coupon, an advance tax adjustable from 1 July 2026. Re-check before releases.",
+    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+    "min_face": 10000000,
+    "tax_bp": 1000,
+    "bills": [{"months": 3, "yield_bp": 808}, {"months": 6, "yield_bp": 844}, {"months": 12, "yield_bp": 853}],
+    "bonds": [{"years": 2, "coupon_bp": 855}, {"years": 5, "coupon_bp": 838}, {"years": 10, "coupon_bp": 927}, {"years": 15, "coupon_bp": 939}, {"years": 20, "coupon_bp": 939}]
   }
 }
