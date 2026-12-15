@@ -1,7 +1,7 @@
 {
-  "version": "0.3.17",
-  "notes": "• Sign in with Google. On the welcome screen tap Continue with Google, or in Settings tap Sign in on the Google account row. Your name, email and photo fill in your profile if it is empty, and Google Drive backup turns on. If your Drive already has a Taka backup, the app offers to restore it.\n\n• Google Drive backup works again. Signing in to Drive failed before; it now opens the Google account picker and asks only for Taka's own hidden folder in your Drive. Taka cannot see your other files.\n\n• Sign out from Settings when you want. Your data stays on this phone.\n\n• Reports in Settings. A new Reports card lets you download the monthly report or the tax year summary straight from Settings.\n\n• Official contact. Settings, About and the privacy policy now give contact@abdullahalfahim.bd. Tap the email to write to us.\n\n• Small phones with large text: the welcome screen and the report sheet now scroll instead of cutting off.\n\nAlready on an older version? Open Settings, then App updates, to install this one. Your data stays.",
-  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.3.17/Taka-0.3.17.apk",
+  "version": "0.3.18",
+  "notes": "• No passphrase for Google Drive backup. Sign in with Google and backups start, with nothing more to set up or remember.\n\n• New phone? Sign in to the same Google account and pick a backup. It opens without a passphrase.\n\n• Backups are still encrypted before they leave your phone. The key is kept in the same hidden Taka folder in your Drive, so anyone who can get into your Google account can open them. Keep your Google account safe with 2-Step Verification.\n\n• Drive backups made before this version still ask for their old passphrase when you restore them. Backup files you save yourself keep their passphrase too.\n\nAlready on an older version? Open Settings, then App updates, to install this one. Your data stays.",
+  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.3.18/Taka-0.3.18.apk",
   "size": 86095806,
-  "sha256": "abb6e9dfcf93559e2326d6d109db1d98547713ba63c4e8c7bac706a9bb473f8b"
+  "sha256": "253c30b8b57318959a010f7cdc3413e624ea92641c403fc3974fcb818c47d373"
 }
