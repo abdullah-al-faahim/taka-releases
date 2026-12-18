@@ -1,7 +1,7 @@
 {
-  "version": "0.3.19",
-  "notes": "• Back up now, from every page. The cloud icon at the top backs up to Google Drive and to your backup folder on the phone at the same time. If one of them can't be reached, the other still saves.\n\n• Nothing set up yet? The same icon opens Google Drive backup, so you can sign in and start.\n\n• Hide amounts is now on the balance card on Home. Tap the eye there to hide or show amounts on every page.\n\nAlready on an older version? Open Settings, then App updates, to install this one. Your data stays.",
-  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.3.19/Taka-0.3.19.apk",
-  "size": 86096038,
-  "sha256": "a2c10cfce3ee15f0ec8298f90ed89f0027c76d6fe9c704572847fec012506d0e"
+  "version": "0.3.20",
+  "notes": "• Google Drive keeps one backup. Each backup now replaces the same file in your Drive instead of adding a new one every time.\n\n• The first backup after this update clears out the older dated backups, so your Drive holds just your latest backup.\n\nAlready on an older version? Open Settings, then App updates, to install this one. Your data stays.",
+  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.3.20/Taka-0.3.20.apk",
+  "size": 86112422,
+  "sha256": "a80efd1b1dd9ea2af7c3ad13056b1df4a26eb9a8868083fcf822cd9690c609fb"
 }
