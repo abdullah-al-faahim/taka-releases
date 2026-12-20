@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/latest"><img src="covers/cover-0.4.0.png" width="100%" alt="Taka 0.4.0: a private, offline money manager made for Bangladesh"></a>
+  <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/latest"><img src="covers/cover-0.4.1.png" width="100%" alt="Taka 0.4.1: a private, offline money manager made for Bangladesh"></a>
 </p>
 
 <h1 align="center">Taka · টাকা</h1>
@@ -33,12 +33,12 @@
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.0/Taka-0.4.0.apk"><img src="screenshots/download-android.svg" width="280" alt="Download for Android"></a><br>
-      <sub>v0.4.0 · APK, 89 MB · Android 8.0 or newer</sub>
+      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.1/Taka-0.4.1.apk"><img src="screenshots/download-android.svg" width="280" alt="Download for Android"></a><br>
+      <sub>v0.4.1 · APK, 89 MB · Android 8.0 or newer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.0/Taka-setup-0.4.0.exe"><img src="screenshots/download-windows.svg" width="280" alt="Download for Windows"></a><br>
-      <sub>v0.4.0 · Installer, 22 MB · Windows 10 or 11, 64-bit</sub>
+      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.1/Taka-setup-0.4.1.exe"><img src="screenshots/download-windows.svg" width="280" alt="Download for Windows"></a><br>
+      <sub>v0.4.1 · Installer, 22 MB · Windows 10 or 11, 64-bit</sub>
     </td>
   </tr>
 </table>
