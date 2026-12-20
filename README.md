@@ -37,8 +37,8 @@
       <sub>v0.4.0 · APK, 89 MB · Android 8.0 or newer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.0/Taka-windows-0.4.0.zip"><img src="screenshots/download-windows.svg" width="280" alt="Download for Windows"></a><br>
-      <sub>v0.4.0 · ZIP, 26 MB · Windows 10 or 11, 64-bit</sub>
+      <a href="https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.0/Taka-setup-0.4.0.exe"><img src="screenshots/download-windows.svg" width="280" alt="Download for Windows"></a><br>
+      <sub>v0.4.0 · Installer, 22 MB · Windows 10 or 11, 64-bit</sub>
     </td>
   </tr>
 </table>
