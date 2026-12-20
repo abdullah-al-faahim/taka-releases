@@ -1,7 +1,7 @@
 {
-  "version": "0.3.20",
-  "notes": "• Google Drive keeps one backup. Each backup now replaces the same file in your Drive instead of adding a new one every time.\n\n• The first backup after this update clears out the older dated backups, so your Drive holds just your latest backup.\n\nAlready on an older version? Open Settings, then App updates, to install this one. Your data stays.",
-  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.3.20/Taka-0.3.20.apk",
-  "size": 86112422,
-  "sha256": "a80efd1b1dd9ea2af7c3ad13056b1df4a26eb9a8868083fcf822cd9690c609fb"
+  "version": "0.4.0",
+  "notes": "Taka is now on Windows, and your phone and PC stay in sync.\n\nNew: Taka for Windows\n• A Windows 11 app with its own design: a navigation pane, tables you can sort, right-click actions and Mica behind the window.\n• Pages for Home, Transactions, Budget, Accounts, Savings, Loans and lent, and Reports. Search everything from the title bar.\n• Shortcuts: Ctrl+N new entry, Ctrl+1 to Ctrl+7 pages, Ctrl+F search, Ctrl+, settings, F5 sync.\n• Sign in with Google in your browser to bring your data across from your phone.\n• Download Taka-windows-0.4.0.zip below, unzip it and run Taka.exe in the Taka folder. Windows 10 or 11, 64-bit.\n\nNew: two-way sync\n• The phone and the PC edit the same data through your Google Drive backup. An entry added on one shows up on the other within a minute or two.\n• If the same entry is changed on both, the latest change wins. Deleted entries stay deleted everywhere.\n• Lock, backup and look settings stay on each device.\n• Update the phone to 0.4.0 as well: older versions back up without merging, so changes made on the PC reach them only after they update.\n\nBetter\n• Back up now runs Google Drive and the folder backup together on every page.",
+  "apk_url": "https://github.com/abdullah-al-faahim/taka-releases/releases/download/v0.4.0/Taka-0.4.0.apk",
+  "size": 93040206,
+  "sha256": "85112449f9aebffcadcf801c39473fa3ff039cb49ad799c186e745dfaedc9aa2"
 }
